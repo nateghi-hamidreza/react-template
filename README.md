@@ -13,7 +13,7 @@ A minimal starting point for React apps, built with Vite and TypeScript.
 
 ## Start a project
 
-You need Node.js 22.12 or later and [pnpm](https://pnpm.io).
+You need [pnpm](https://pnpm.io). It uses the Node.js and pnpm versions pinned in `package.json`, and downloads them if needed.
 
 ```bash
 npx tiged nateghi-hamidreza/react-template my-app
