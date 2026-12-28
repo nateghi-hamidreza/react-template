@@ -27,16 +27,18 @@ Then change the project name in `package.json`, the title in `index.html`, and t
 
 ## Scripts
 
-| Command             | What it does                        |
-| ------------------- | ----------------------------------- |
-| `pnpm dev`          | Start the dev server                |
-| `pnpm build`        | Type-check and build for production |
-| `pnpm preview`      | Preview the production build        |
-| `pnpm test`         | Run the tests once                  |
-| `pnpm test:watch`   | Rerun tests as you edit             |
-| `pnpm lint`         | Lint the code                       |
-| `pnpm format`       | Format all files                    |
-| `pnpm format:check` | Check formatting                    |
+| Command             | What it does                                     |
+| ------------------- | ------------------------------------------------ |
+| `pnpm dev`          | Start the dev server                             |
+| `pnpm build`        | Type-check and build for production              |
+| `pnpm preview`      | Preview the production build                     |
+| `pnpm check`        | Run the format check, lint, type check and tests |
+| `pnpm test`         | Run the tests once                               |
+| `pnpm test:watch`   | Rerun tests as you edit                          |
+| `pnpm lint`         | Lint the code                                    |
+| `pnpm typecheck`    | Check types                                      |
+| `pnpm format`       | Format all files                                 |
+| `pnpm format:check` | Check formatting                                 |
 
 ## Conventions
 
