@@ -1,32 +1,40 @@
-# React + TypeScript + Vite
+# React template
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A minimal starting point for React apps, built with Vite and TypeScript.
 
-Currently, two official plugins are available:
+## What's included
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- [React 19](https://react.dev) and [TypeScript](https://www.typescriptlang.org)
+- [Vite](https://vite.dev) for the dev server and builds
+- [Oxlint](https://oxc.rs/docs/guide/usage/linter) for linting
+- [Oxfmt](https://oxc.rs/docs/guide/usage/formatter) for formatting
+- `@/` import alias for `src`
 
-## React Compiler
+## Start a project
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+You need Node.js 22.12 or later and [pnpm](https://pnpm.io).
 
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```bash
+npx tiged nateghi-hamidreza/react-template my-app
+cd my-app
+git init -b main
+pnpm install
+pnpm dev
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+Then change the project name in `package.json`, the title in `index.html`, and this README.
+
+## Scripts
+
+| Command             | What it does                        |
+| ------------------- | ----------------------------------- |
+| `pnpm dev`          | Start the dev server                |
+| `pnpm build`        | Type-check and build for production |
+| `pnpm preview`      | Preview the production build        |
+| `pnpm lint`         | Lint the code                       |
+| `pnpm format`       | Format all files                    |
+| `pnpm format:check` | Check formatting                    |
+
+## Conventions
+
+Import rules are in [AGENTS.md](AGENTS.md), which coding agents also read.
