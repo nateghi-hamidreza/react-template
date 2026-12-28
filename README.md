@@ -40,6 +40,8 @@ Then change the project name in `package.json`, the title in `index.html`, and t
 | `pnpm format`       | Format all files                                 |
 | `pnpm format:check` | Check formatting                                 |
 
+`pnpm check` also runs before every commit. To skip it once, use `git commit --no-verify`.
+
 ## Conventions
 
 Import rules are in [AGENTS.md](AGENTS.md), which coding agents also read.
