@@ -8,6 +8,7 @@ A minimal starting point for React apps, built with Vite and TypeScript.
 - [Vite](https://vite.dev) for the dev server and builds
 - [Oxlint](https://oxc.rs/docs/guide/usage/linter) for linting
 - [Oxfmt](https://oxc.rs/docs/guide/usage/formatter) for formatting
+- [Vitest](https://vitest.dev) and [React Testing Library](https://testing-library.com/react) for tests
 - `@/` import alias for `src`
 
 ## Start a project
@@ -31,6 +32,8 @@ Then change the project name in `package.json`, the title in `index.html`, and t
 | `pnpm dev`          | Start the dev server                |
 | `pnpm build`        | Type-check and build for production |
 | `pnpm preview`      | Preview the production build        |
+| `pnpm test`         | Run the tests once                  |
+| `pnpm test:watch`   | Rerun tests as you edit             |
 | `pnpm lint`         | Lint the code                       |
 | `pnpm format`       | Format all files                    |
 | `pnpm format:check` | Check formatting                    |
