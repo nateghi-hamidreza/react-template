@@ -45,3 +45,11 @@ Then change the project name in `package.json`, the title in `index.html`, and t
 ## Conventions
 
 Import rules are in [AGENTS.md](AGENTS.md), which coding agents also read.
+
+## Staying up to date
+
+This template is kept up to date with Vite's official [`react-ts` template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) by following its RSS feed in [NetNewsWire](https://netnewswire.com):
+
+```text
+https://github.com/vitejs/vite/commits/main/packages/create-vite/template-react-ts.atom
+```
